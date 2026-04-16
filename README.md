@@ -30,25 +30,4 @@
 ---
 *「為了約束而建立協議，為了信任而建立驗證。」*
 ```
-
----
-
-### 2. Git Commit 說明註解 (Commit Message)
-
-針對這次的「框架定基」，我建議使用結構化的 **Conventional Commits** 格式，這能讓你的 Git Log 看起來像專業的大型開源專案。
-
-#### 建議的 Commit Message 內容：
-
-```text
-feat: initialize Memoir-Driven Development (MDD) framework
-
-- Implement multi-language AI skills (Python, JS, C++) in `.opencode/skills/`
-- Establish the "[ ] -> [/] -> [x]" state transition protocol
-- Define `MEMOIR.md` as the Single Source of Truth (SSOT)
-- Add language-agnostic environment probing (Makefile, package.json, requirements.txt)
-- Integrate automated contract verification loop (Dev vs QA separation)
-
-Ref: Inspired by small model constraints and Spec-Driven Development (SDD) principles.
-```
-
 ---
