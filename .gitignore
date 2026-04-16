@@ -1,0 +1,6 @@
+# .gitignore 範例
+__pycache__/
+*.db
+node_modules/
+.DS_Store
+*.pyc
